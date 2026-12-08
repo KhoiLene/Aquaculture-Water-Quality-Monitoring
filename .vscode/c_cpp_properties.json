@@ -1,0 +1,39 @@
+{
+  "configurations": [
+    {
+      "name": "ESP32 (Arduino)",
+      "compilerPath": "C:/Users/lengu/AppData/Local/Arduino15/packages/esp32/tools/esp-x32/2601/bin/xtensa-esp32-elf-g++.exe",
+      "includePath": [
+        "${workspaceFolder}/Aquaculture Water Quality Monitoring",
+        "C:/Users/lengu/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.12/cores/esp32",
+        "C:/Users/lengu/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.12/variants/esp32",
+        "C:/Users/lengu/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/WiFi/src",
+        "C:/Users/lengu/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/Network/src",
+        "C:/Users/lengu/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/NetworkClientSecure/src",
+        "C:/Users/lengu/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/Wire/src",
+        "C:/Users/lengu/AppData/Local/Arduino15/packages/esp32/tools/esp32-libs/3.3.12/qio_qspi/include",
+        "C:/Users/lengu/AppData/Local/Arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/**",
+        "C:/Users/lengu/Documents/Arduino/libraries/PubSubClient/src",
+        "C:/Users/lengu/Documents/Arduino/libraries/ArduinoJson/src",
+        "C:/Users/lengu/Documents/Arduino/libraries/OneWire",
+        "C:/Users/lengu/Documents/Arduino/libraries/DallasTemperature",
+        "C:/Users/lengu/Documents/Arduino/libraries/LiquidCrystal_I2C"
+      ],
+      "defines": [
+        "ESP32=ESP32",
+        "ARDUINO=10607",
+        "ARDUINO_ESP32_DEV",
+        "ARDUINO_ARCH_ESP32",
+        "F_CPU=240000000L",
+        "CORE_DEBUG_LEVEL=0",
+        "ARDUINO_RUNNING_CORE=1",
+        "ARDUINO_EVENT_RUNNING_CORE=1",
+        "ARDUINO_USB_CDC_ON_BOOT=0"
+      ],
+      "cStandard": "c17",
+      "cppStandard": "c++20",
+      "intelliSenseMode": "gcc-x64"
+    }
+  ],
+  "version": 4
+}

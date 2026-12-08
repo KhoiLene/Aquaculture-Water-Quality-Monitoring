@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "author": "Aquaculture IoT Group",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ds18b20", "id": "temp1", "top": -130, "left": 180, "attrs": { "temperature": "28.5" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -60, "left": 180, "rotate": 90, "attrs": { "value": "4700" } },
+    { "type": "wokwi-potentiometer", "id": "pot_ph", "top": 60, "left": -150, "attrs": { "value": "2100" } },
+    { "type": "wokwi-potentiometer", "id": "pot_do", "top": 180, "left": -150, "attrs": { "value": "2400" } },
+    { "type": "wokwi-led", "id": "led_alert", "top": 40, "left": 180, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 110, "left": 180, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-relay-module", "id": "relay_aerator", "top": 170, "left": 170, "attrs": {} },
+    { "type": "wokwi-lcd2004", "id": "lcd1", "top": 10, "left": 310, "attrs": { "pins": "i2c" } }
+  ],
+  "connections": [
+    [ "esp:3V3", "temp1:VCC", "red", [ "h-15", "v-140" ] ],
+    [ "esp:GND.1", "temp1:GND", "black", [ "h-25", "v-120" ] ],
+    [ "esp:4", "temp1:DQ", "green", [ "h40", "v-130" ] ],
+    [ "temp1:VCC", "r1:1", "red", [ "v0" ] ],
+    [ "temp1:DQ", "r1:2", "green", [ "v0" ] ],
+
+    [ "esp:3V3", "pot_ph:VCC", "red", [ "h-40", "v60" ] ],
+    [ "esp:GND.1", "pot_ph:GND", "black", [ "h-50", "v130" ] ],
+    [ "esp:34", "pot_ph:SIG", "blue", [ "h-60", "v50" ] ],
+
+    [ "esp:3V3", "pot_do:VCC", "red", [ "h-40", "v180" ] ],
+    [ "esp:GND.1", "pot_do:GND", "black", [ "h-50", "v250" ] ],
+    [ "esp:35", "pot_do:SIG", "orange", [ "h-60", "v150" ] ],
+
+    [ "esp:2", "r2:1", "red", [ "h50" ] ],
+    [ "r2:2", "led_alert:A", "red", [ "v0" ] ],
+    [ "esp:GND.2", "led_alert:C", "black", [ "h60", "v-30" ] ],
+
+    [ "esp:5V", "relay_aerator:VCC", "red", [ "h-30", "v40", "h200" ] ],
+    [ "esp:GND.2", "relay_aerator:GND", "black", [ "h70", "v80" ] ],
+    [ "esp:5", "relay_aerator:IN", "purple", [ "h50", "v110" ] ],
+
+    [ "esp:5V", "lcd1:VCC", "red", [ "h-30", "v20", "h320" ] ],
+    [ "esp:GND.2", "lcd1:GND", "black", [ "h70", "v20", "h200" ] ],
+    [ "esp:21", "lcd1:SDA", "cyan", [ "h60", "v20", "h210" ] ],
+    [ "esp:22", "lcd1:SCL", "yellow", [ "h50", "v10", "h220" ] ]
+  ]
+}
