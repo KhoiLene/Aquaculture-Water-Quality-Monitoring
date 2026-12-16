@@ -14,6 +14,9 @@ if (Test-Path $stage) {
 }
 New-Item -ItemType Directory -Force -Path $stage | Out-Null
 Copy-Item (Join-Path $projectDir "wifi-scan.ino") (Join-Path $stage "wokwi_aquaculture_sketch.ino") -Force
+if (Test-Path (Join-Path $projectDir "secrets.h")) {
+    Copy-Item (Join-Path $projectDir "secrets.h") (Join-Path $stage "secrets.h") -Force
+}
 
 & $arduinoCli compile --fqbn esp32:esp32:esp32 --output-dir $outDir $stage
 if ($LASTEXITCODE -ne 0) {
