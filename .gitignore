@@ -5,5 +5,3 @@
 *.pem
 *.crt
 
-# Office temp files
-~$*.docx
