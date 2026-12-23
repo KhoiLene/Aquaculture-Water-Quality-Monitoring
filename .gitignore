@@ -4,4 +4,8 @@
 *.key
 *.pem
 *.crt
+*.zip
+
+# Office temp files
+~$*.docx
 
