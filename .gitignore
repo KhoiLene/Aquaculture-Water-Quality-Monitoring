@@ -1,11 +1,9 @@
-# Secrets & AWS IoT Certificates / Private Keys
 **/secrets.h
 **/Key-Amazon/
 *.key
 *.pem
 *.crt
 *.zip
+*.png
 
-# Office temp files
-~$*.docx
 
